@@ -1,0 +1,7 @@
+neo4j
+dotenv
+openai
+langchain
+langchain-core
+langchain-openai
+langchain-neo4j
